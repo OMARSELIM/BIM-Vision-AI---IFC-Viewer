@@ -1,0 +1,7 @@
+{
+  "name": "BIM Vision AI - IFC Viewer",
+  "description": "A sophisticated IFC (Industry Foundation Classes) file viewer for BIM professionals, featuring 3D visualization, property exploration, and AI-powered model analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
